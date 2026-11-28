@@ -1,3 +1,0 @@
-streamlit==1.67.0
-ultralytics==8.4.204
-Pillow==13.0.0
